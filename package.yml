@@ -1,5 +1,5 @@
 package: community.lazycat.app.transmute
-version: 2.1.1
+version: 2.2.0
 name: Transmute
 description: "Self-hosted file converter supporting 3000+ conversions"
 min_os_version: 1.5.0
